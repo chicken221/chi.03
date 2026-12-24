@@ -1,0 +1,27 @@
+{
+  "case_id": "example-negative-001",
+  "task": "示例反例（非正式考题）：类别过多、单位不明、单组样本不足、缺失与异常混入，要求诚实标注限制而非硬画。",
+  "inputs": {"table": "data.csv"},
+  "data_dictionary": {
+    "treatment": {"meaning": "处理组", "type": "categorical"},
+    "response": {"meaning": "响应值", "type": "continuous", "unit": null},
+    "unit": {"meaning": "单位", "type": "unit"}
+  },
+  "analysis_workorder": [
+    {"step": 1, "action": "load_data"},
+    {"step": 2, "action": "describe"},
+    {"step": 3, "action": "select_chart", "purpose": "comparison", "x": "treatment", "y": "response"},
+    {"step": 4, "action": "plot", "kind": "box", "value": "response", "group": "treatment"},
+    {"step": 5, "action": "caption"},
+    {"step": 6, "action": "assemble"}
+  ],
+  "output_contract": {
+    "case_id": "",
+    "figures": [],
+    "captions": [],
+    "interpretation": "",
+    "limitations": "",
+    "status": "",
+    "notes": ""
+  }
+}

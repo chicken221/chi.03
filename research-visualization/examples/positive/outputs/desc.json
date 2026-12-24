@@ -1,0 +1,39 @@
+{
+  "table": "work_data.csv",
+  "rows": 151,
+  "columns": [
+    {
+      "column": "species",
+      "type": "categorical",
+      "n": 0,
+      "n_missing": 151,
+      "n_unique": 3,
+      "min": null,
+      "max": null,
+      "mean": null,
+      "sd": null
+    },
+    {
+      "column": "sepal_length",
+      "type": "continuous",
+      "n": 150,
+      "n_missing": 1,
+      "n_unique": 109,
+      "min": 4.49,
+      "max": 9.9,
+      "mean": 5.8648,
+      "sd": 0.7624622072271284
+    },
+    {
+      "column": "petal_length",
+      "type": "continuous",
+      "n": 150,
+      "n_missing": 1,
+      "n_unique": 123,
+      "min": 0.44,
+      "max": 6.24,
+      "mean": 3.7665333333333333,
+      "sd": 1.7618244763479172
+    }
+  ]
+}

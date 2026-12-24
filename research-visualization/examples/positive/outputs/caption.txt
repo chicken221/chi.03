@@ -1,0 +1,2 @@
+图1 三种物种花萼长度比较
+图型：box。数据源：work_data.csv，样本量 n=151。单位：cm。各组 n：setosa=50，versicolor=50，virginica=50。误差线表示标准误（SE）。显著性标记：setosa-versicolor:***;versicolor-virginica:***。

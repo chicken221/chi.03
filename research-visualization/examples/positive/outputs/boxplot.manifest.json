@@ -1,0 +1,63 @@
+{
+  "kind": "box",
+  "source": "work_data.csv",
+  "unit": "cm",
+  "errorbar": "se",
+  "palette": "okabe",
+  "value": "sepal_length",
+  "group": "species",
+  "x": null,
+  "y": null,
+  "n_total": 151,
+  "significance": "setosa-versicolor:***;versicolor-virginica:***",
+  "versions": {
+    "numpy": "2.3.2",
+    "matplotlib": "3.10.9"
+  },
+  "per_group": {
+    "setosa": {
+      "n": 50,
+      "mean": 5.150000000000001,
+      "median": 5.105,
+      "sd": 0.7319724540373003,
+      "se": 0.1035165371783067,
+      "ci95": [
+        4.941975730253108,
+        5.3580242697468945
+      ]
+    },
+    "versicolor": {
+      "n": 50,
+      "mean": 5.860799999999999,
+      "median": 5.835,
+      "sd": 0.29964495997899976,
+      "se": 0.042376196629904474,
+      "ci95": [
+        5.775641844608824,
+        5.945958155391175
+      ]
+    },
+    "virginica": {
+      "n": 50,
+      "mean": 6.583600000000001,
+      "median": 6.5649999999999995,
+      "sd": 0.30594624044236324,
+      "se": 0.043267332259065,
+      "ci95": [
+        6.49665104051554,
+        6.670548959484461
+      ]
+    }
+  },
+  "groups": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "chart_type": "box",
+  "outputs": [
+    "outputs/boxplot.png",
+    "outputs/boxplot.svg",
+    "outputs/boxplot.pdf"
+  ]
+}

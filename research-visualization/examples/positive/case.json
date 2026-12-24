@@ -1,0 +1,32 @@
+{
+  "case_id": "example-positive-001",
+  "task": "示例案例（非正式考题）：为三组数据选择合适图型并生成发表级图件（含单位、误差线定义、图注与导出）。",
+  "inputs": {
+    "table": "data.csv",
+    "note": "运行时数据也可能是 SQLite 数据库；load-data 命令两种都支持。"
+  },
+  "data_dictionary": {
+    "species": {"meaning": "物种/分组", "type": "categorical", "levels": ["setosa", "versicolor", "virginica"]},
+    "sepal_length": {"meaning": "花萼长度", "unit": "cm", "type": "continuous", "qc": {"min": 0, "max": 15}},
+    "petal_length": {"meaning": "花瓣长度", "unit": "cm", "type": "continuous", "qc": {"min": 0, "max": 15}}
+  },
+  "analysis_workorder": [
+    {"step": 1, "action": "load_data", "note": "读数据"},
+    {"step": 2, "action": "describe", "note": "识别列类型、缺失、异常、重复"},
+    {"step": 3, "action": "select_chart", "purpose": "comparison", "x": "species", "y": "sepal_length", "note": "图表选择：分类×连续→箱线/小提琴"},
+    {"step": 4, "action": "plot", "kind": "box", "value": "sepal_length", "group": "species", "unit": "cm", "errorbar": "se", "note": "制图：单位、误差线定义、色盲安全配色、显著性标记"},
+    {"step": 5, "action": "caption", "note": "生成自足图注（含 n、单位、误差线定义）"},
+    {"step": 6, "action": "export", "formats": "png,svg,pdf", "note": "300 dpi 位图 + 矢量导出"},
+    {"step": 7, "action": "verify", "note": "图-数据一致性校验"},
+    {"step": 8, "action": "assemble", "note": "按 output_contract 组装 result.json"}
+  ],
+  "output_contract": {
+    "case_id": "",
+    "figures": [],
+    "captions": [],
+    "interpretation": "",
+    "limitations": "",
+    "status": "",
+    "notes": ""
+  }
+}

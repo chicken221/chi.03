@@ -1,0 +1,28 @@
+{
+  "purpose": "comparison",
+  "variables": {
+    "x": "categorical",
+    "y": "continuous"
+  },
+  "recommend": [
+    {
+      "chart": "boxplot + 散点抖动（2~8 组）",
+      "reason": "连续量跨分类比较，显示中位数/四分位/离群点"
+    },
+    {
+      "chart": "violin（大样本且想显示分布形态）",
+      "reason": "violin 展示密度形状，配合箱线"
+    },
+    {
+      "chart": "bar + 误差线（聚合均值比较，标误差线定义）",
+      "reason": "均值比较需给 SD/SE/CI 定义"
+    }
+  ],
+  "avoid": [
+    {
+      "chart": "pie",
+      "reason": "饼图不能表达连续量的分布与误差"
+    }
+  ],
+  "rationale": []
+}
